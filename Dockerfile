@@ -1,4 +1,4 @@
-FROM nginx:1.31.9
+FROM nginx:1.31.11
 
 RUN apt update && apt install -y supervisor cron logrotate
 
